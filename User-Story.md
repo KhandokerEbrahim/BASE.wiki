@@ -22,7 +22,7 @@ Delete passenger information
 As an Adminstration I want to insert train details so that new information is added.
 
 Confirmation: Insert train details Insert ticket details
-6 Cancel Booking
+# 6 Cancel Booking
 As a user I want to cancel my booking so that I get my money back
 
 Confirmation:
