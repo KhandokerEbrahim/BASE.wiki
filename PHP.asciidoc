@@ -11,11 +11,14 @@ Another advantage to using the PHP hyper text Preprocessor is it’s developed a
 •	Stable
 PHP has been in existence for about twenty-two years. Over this era, many developers have worked on the application to enhance the usage of the application. lots of bugs are discovered over the years and therefore the bugs are fixed quickly by the team of developers. Based on this, the programming language is currently very stable.
 
-###Disadvantages of PHP Language
+### Disadvantages of PHP Language
+
 •	Security: 
 Since it is open sourced, so all people can see the source code, if there are bugs in the source code of website development, it can be used by people to explore the weakness of PHP.
+
 •	Large Applications Compatibility:
  It is not suitable for large Web Applications, hard to maintain since it is not very modular.
+
 •	Weak type:
 Implicit conversion may surprise unwary programmers and lead to unexpected bugs.
 
