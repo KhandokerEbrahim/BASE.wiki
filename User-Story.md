@@ -1,1 +1,12 @@
-this page is for test
+# 1 Sign Up
+As a User I want to sign up so that I can keep track of my purchase.
+Confirmation:
+Success – valid user logged in and refer to home page
+a. “Remember me” ticked – store cookie/automatic login next time.
+b. “Remember me” not ticked – force login next time.
+Failure – display message:
+a. “Email address in wrong format”
+b. “Incorrect user name, please try again”
+c. “Incorrect password, please try again”
+d. “Service unavailable – please try again later”
+“Account has expired – refer to account renewal page
