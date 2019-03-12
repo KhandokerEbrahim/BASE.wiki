@@ -50,7 +50,7 @@ Entity Framework
 ## NUnit:
 
 ### Advantages:
-•	Fast
+•	Fast and less costly
 
 •	Test Isolation “Any Unit Test is better than none”
 
