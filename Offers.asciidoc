@@ -1,8 +1,8 @@
-As a user I want to check offers so that I can take one
+As a user I want to check offers so that I can take one
 
 ## Confirmation:
 
-Available offers
+Available offers:
 
 a.Eid offer
 
