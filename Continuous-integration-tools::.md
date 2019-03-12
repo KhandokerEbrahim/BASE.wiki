@@ -1,35 +1,52 @@
-Buildbot:
+## Buildbot:
 
-Advantages:
+### Advantages:
 
 •	Highly configurable builds
+
 •	Hosted internally
+
 •	Free open source
+
 •	No external web fonts by default
+
 •	They build your code and run your tests without your conscious involvement
+
 •	They can build your code and run your tests in multiple environments.
+
 •	They provide a de facto set of docs on your build & test environment
+
 •	They are evidence that it is possible to build your code and run your tests on at least some platform.
+
 •	They can run all the tests, even the slow ones, regularly.
 
-Disadvantages:
+### Disadvantages:
+
 
 •	It's online documentation is very sparse and it is very difficult to find docs for a consistent version number. Most of my gripes are with the Buildbot Website itself more than the product.
+
 •	Flexibility comes with a cost and you have to be a programmer to do something beyond trivial. Some of Buildbot extensions were hard to customize and reuse
+
 •	The learning curve to get started with this was much heavier
+
 •	Debugging not easy
 
 
 
-Jenkins:
+## Jenkins:
 
-Advantages:
+### Advantages:
 
 •	Easy installation
+
 •	There are a lot of plugins that can be installed on Jenkins to integrate different build and analysis tools
+
 •	Open source with great support
+
 •	Build and deployment automation. You can build almost any code base from most standard code repositories and push the artifacts to the application servers.
+
 •	Many plugins. The Plugin community is huge, so if Jenkins doesn't do something out of the box, there is probably a plugin to do it.
+
 •	Multiple step orchestration. Any build can be created with many steps, including pre and post build. Additionally, you can tie builds together.
 •	Delivery: Jenkins does a perfect job in hands of our Release Engineering department to provide new product builds to numerous projects in timely fashion.
 •	Continuous Integration: Quality Assurance team does not start working on a System Test of the new build until it passed an automated Sanity Test in a CI environment.
