@@ -1,0 +1,12 @@
+As a user I want to book ticket so that I can travel
+
+Confirmation:
+
+Successful:
+
+Ticket booked successfully.
+System display tracking number.
+
+Unsuccessful:
+
+Server is busy ,try again later.
