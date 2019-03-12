@@ -10,6 +10,9 @@
 
 ![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/offers.PNG)
 
-12 Train Tracking
+# 12 Train Tracking
 ![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/train%20tracking.PNG) 
 
+# 13 Payment System
+
+![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/payment.PNG)
