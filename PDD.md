@@ -14,15 +14,6 @@ Our projct is mainly web-based application. For variety uses we have planned to 
 
 
 
-# 4. Project Beneficiaries [Target Population]
-Who will benefit from the project, and how will they benefit?  State demographics and numbers.
-As two other transportation system bus & airplane is costly so common people prefer train. So our main target for this project is to reach the common population of Bangladesh.
-
-How did and how will project beneficiaries or target groups participate in the project?
-We will conduct some survey (interview,questioniare) on the target population to collect data on their preferences, suggestions,response, possibility of success etc. 
-After releasing our beta version we will need some people from target group to detect the bugs.
-
-
 
 # 5. Project Management
 How will the project be managed and/or administered within your organization?
@@ -81,39 +72,6 @@ Training
 Proper use of  Limited resources
 
 
-
-
-
-
-
-
-
-# 7. Budget & Funding Plan
-Each activity in your plan of work will have a corresponding cost (whether cash or in-kind match, part of your federal grant request or from another source).  
- 	 For the following sectors we need funding:
-We need around 50 people to survey for checking acceptance of this project.
-We need to hire a designer, software engineer, app developer
-Buy Cloud Storage
-Buy server
-Buy domain  
-Rent work station
-Additional hardware
-Maintaining website for a long term
-TVC for advertisement this product  
- Field worker for selling this product 
-
-Identify other organizations that may/will make a financial contribution to this project (in kind or cash). 
-Bangladesh Railway as investor
-ICT division as investor
-Some mobile Banking Service 
-Some commercial Bank 
-Some hardware company may provide hardware facilities
-
-What will they provide?  For what purpose?
-Bangladesh Railway : They may invest as the system will make the railway dynamic, easy & prifitable. Moreover it will reduce the diligence of the employee of Bangladesh Railway.
-ICT division as investor: As Bangladesh government is materializing ‘Digital Bangladesh’ concept so we think we might get handsome amount of grants.
-
-Some mobile Banking Service & commercial Bank: They might be interested for being payment partner.
 
 
 
