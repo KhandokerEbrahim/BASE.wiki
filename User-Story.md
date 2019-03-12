@@ -15,5 +15,10 @@ As an admistrator I want to delete information so that there is no unnecessary i
 
 Confirmation:
 Delete ticket information
+
 Delete train information
 Delete passenger information
+# 5 Insert Details
+As an Adminstration I want to insert train details so that new information is added.
+
+Confirmation: Insert train details Insert ticket details
