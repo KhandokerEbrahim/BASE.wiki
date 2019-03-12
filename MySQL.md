@@ -15,10 +15,10 @@ Oracle drives MySQL innovation, delivering new capabilities to power next genera
 
 ### Disadvantages:
 
-Memory usage increased: If we use many stored procedures, the memory usage of every connection that is using those stored procedures will increase substantially.
+* Memory usage increased: If we use many stored procedures, the memory usage of every connection that is using those stored procedures will increase substantially.
 
-Restricted for complex business logic: Actually, stored procedure’s constructs are not designed for developing complex and flexible business logic.
+* Restricted for complex business logic: Actually, stored procedure’s constructs are not designed for developing complex and flexible business logic.
 
-Difficult to debug: It is difficult to debug stored procedures. Only a few database management systems allow you to debug stored procedures. Unfortunately, MySQL does not provide facilities for debugging stored procedures.
+* Difficult to debug: It is difficult to debug stored procedures. Only a few database management systems allow you to debug stored procedures. Unfortunately, MySQL does not provide facilities for debugging stored procedures.
 
-Difficult to maintain: It is not easy to develop and maintain stored procedures. Developing and maintaining stored procedures are often required a specialized skill set that not all application developers possess. This may lead to problems in both application development and maintenance phases.
+* Difficult to maintain: It is not easy to develop and maintain stored procedures. Developing and maintaining stored procedures are often required a specialized skill set that not all application developers possess. This may lead to problems in both application development and maintenance phases.
