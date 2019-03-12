@@ -5,3 +5,8 @@
 # 4 Delete Details
 
 ![4 Delete Details](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/delete%20details.PNG)
+
+# 7 Offers
+
+![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/offers.PNG)
+
