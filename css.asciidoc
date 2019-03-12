@@ -12,7 +12,7 @@ The following are the advantages of CSS −
 •	Platform Independence − The Script offer consistent platform independence and can support latest browsers as well.
 
 
-##CSS Disadvantages
+## CSS Disadvantages
  
 •	Come in different levels - There’s CSS, CSS 1 up to CSS3, which has resulted in confusion among developers and web browsers. One type of CSS should be enough. It would be preferable than having to choose which CSS level to use.
 
