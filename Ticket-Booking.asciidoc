@@ -1,12 +1,12 @@
 As a user I want to book ticket so that I can travel
 
-Confirmation:
+## Confirmation:
 
-Successful:
+### Successful:
 
 Ticket booked successfully.
 System display tracking number.
 
-Unsuccessful:
+### Unsuccessful:
 
 Server is busy ,try again later.
