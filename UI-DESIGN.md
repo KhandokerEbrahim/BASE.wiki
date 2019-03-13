@@ -3,6 +3,8 @@
 ![1 Sign Up](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/log%20in.PNG)
 
 # 2 Ticket Booking
+
+![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/ticket%20booking.jpg)
   
 
 
@@ -11,7 +13,7 @@
 ![4 Delete Details](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/delete%20details.PNG)
 
 
-# 3 Update Details
+# 4 Update Details
 
 ![](https://github.com/KhandokerEbrahim/BASE/blob/master/update%20details.jpg)
 # 3 Insert Deatails
@@ -21,7 +23,7 @@
 
 ![4 Delete Details](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/delete%20details.PNG)
 
-# Insert Details
+# 5 Insert Details
 ![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/ticket%20booking.jpg)
 
 # 6 Canceling Booking
@@ -32,11 +34,14 @@
 
 ![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/search%20train.jpg)
 
-# 7 Offers
 
-![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/offers.PNG)
 # 8 Check Ticket Details
 ![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/check%20train%20details.jpg) 
+
+# 9 Offers
+
+![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/offers.PNG)
+
 # 10 Feedback and Offers
 ![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/feedback%20and%20complain.jpg)
 
