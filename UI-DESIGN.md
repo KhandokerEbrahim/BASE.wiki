@@ -3,6 +3,13 @@
 ![1 Sign Up](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/log%20in.PNG)
 
 # 2 Ticket Booking
+  
+
+
+# 3 Delete Details
+
+![4 Delete Details](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/delete%20details.PNG)
+
 
 # 3 Update Details
 
