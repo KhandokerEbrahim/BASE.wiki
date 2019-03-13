@@ -8,6 +8,9 @@
 
 ![4 Delete Details](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/delete%20details.PNG)
 
+# Insert Details
+![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/ticket%20booking.jpg)
+
 # 7 Offers
 
 ![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/offers.PNG)
