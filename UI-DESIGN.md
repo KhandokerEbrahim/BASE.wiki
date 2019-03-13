@@ -1,7 +1,9 @@
 # 1 Sign Up
 
 ![1 Sign Up](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/log%20in.PNG)
+
 # 3 Update Details
+
 ![](https://github.com/KhandokerEbrahim/BASE/blob/master/update%20details.jpg)
 # 3 Insert Deatails
 ![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/insert%20details.jpg)
@@ -28,6 +30,9 @@
 ![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/check%20train%20details.jpg) 
 # 10 Feedback and Offers
 ![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/feedback%20and%20complain.jpg)
+
+# 11 Terms and policy
+
 # 12 Train Tracking
 ![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/train%20tracking.PNG) 
 
