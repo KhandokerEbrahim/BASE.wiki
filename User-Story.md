@@ -45,3 +45,18 @@ Type of user
 a. Premium user can cancel ticket at last minute.
 b. Non-premium member can cancel ticket before 24 hours.
 System send cancellation email.
+# 7 Search Train
+As a user I want to search a train so that I can take the train for a tour
+
+## Confirmation:
+
+System will show train   details:
+
+        -Name
+
+        -Destination
+
+        -Time
+
+
+
