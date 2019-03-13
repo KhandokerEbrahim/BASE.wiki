@@ -24,7 +24,17 @@ System display tracking number.
 
 Server is busy ,try again later.
 
-#  3 
+#  3 Terms & policy
+
+As an adminstrator I want to update information so that one can find up to date details
+
+## Confirmation
+ 
+update train details
+
+update ticket details.
+
+
 # 4 Delete Details
 As an admistrator I want to delete information so that there is no unnecessary information
 
