@@ -27,6 +27,19 @@ Identify any constraints
 
 Write our strategy.
 
+#  4 Project Beneficiaries [Target Population]
+
+## Who will benefit from the project, and how will they benefit? State demographics and numbers.
+
+As two other transportation system bus & airplane is costly so common people prefer train. So our main target for this project is to reach the common population of Bangladesh.
+
+## How did and how will project beneficiaries or target groups participate in the project?
+
+We will conduct some survey (interview,questioniare) on the target population to collect data on their preferences, suggestions,response, possibility of success etc.
+
+After releasing our beta version we will need some people from target group to detect the bugs.
+
+
 
 
 
