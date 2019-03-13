@@ -11,6 +11,8 @@
 # Insert Details
 ![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/ticket%20booking.jpg)
 
+# 6 Canceling Booking
+
 # 7 Offers
 
 ![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/offers.PNG)
