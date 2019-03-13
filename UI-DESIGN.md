@@ -14,6 +14,8 @@
 # 7 Offers
 
 ![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/offers.PNG)
+# 8 Check Ticket Details
+![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/check%20train%20details.jpg) 
 
 # 12 Train Tracking
 ![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/train%20tracking.PNG) 
