@@ -10,6 +10,23 @@ We think our project will replace the conventional train ticket booking & train 
 What is your theoretical framework or approach? What other approaches could be taken to this problem or question, and what are the comparative and compelling advantages of your approach?
 Our projct is mainly web-based application. For variety uses we have planned to develop an android app at first. Based on the success we will make desicion on developing ios or other os app.
 
+# 3 Plan of works
+A work plan is an outline of a set of goals and processes by which a team and/or person can accomplish those goals, and offering the reader a better understanding of the scope of the project. Work plans, whether used in professional or academic life, help you stay organized while working on projects. Through work plans, you break down a process into small, achievable tasks and identify the things you want to accomplish. Learn how to write a work plan so that you can be prepared for upcoming projects.
+
+Our work plan is given below:
+
+Identify the purpose for our work plan.
+
+Write the introduction and background.
+
+Determine our goal(s) and objectives.
+
+List our resources
+
+Identify any constraints
+
+Write our strategy.
+
 
 
 
