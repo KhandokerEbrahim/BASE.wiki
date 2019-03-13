@@ -4,7 +4,7 @@
 
 # 2NF
 
-https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/IMG/DATA%20BASE/2%20NF.jpg
+![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/IMG/DATA%20BASE/2%20NF.jpg)
 
 # 3NF
 ![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/IMG/DATA%20BASE/3%20NF.jpg)
