@@ -1,6 +1,6 @@
 # 1 Sign Up
 
-![1 Sign Up](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/log%20in.PNG)
+![1 Sign Up](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/IMG/UI/log%20in.PNG)
 
 # 2 Ticket Booking
 
