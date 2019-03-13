@@ -53,9 +53,7 @@ As a user I want to search a train so that I can take the train for a tour
 System will show train   details:
 
         -Name
-
         -Destination
-
         -Time
 
 
