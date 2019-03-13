@@ -238,5 +238,133 @@ Entity Framework
 •	Can be slow when working with large data sets at once.
 
 •	When working on multiple workspaces on the same machine, Perforce can make it difficult not to mess up the code.
+## TestNG:
+
+
+### Advantages :
+
+•	It generate logs
+
+•	You can do parallel testing
+
+•	Annotations helps to set program/function priority easy
+
+•	Allow to generate HTML report of execution
+
+•	You can group test cases
+
+•	You can set test cases priorities.
+
+•	You can do data Parameterization
+
+•	TestNG really makes automation testing easy.
+
+•	In TestNG Annotations are easy to understand over JUnit.
+
+•	In TestNG there is no constraint like you have to declare @BeforeClass and @AfterClass, which is present in JUnit.
+
+•	As method name constraint is present in JUnit, such method name constraint is not present in TestNG and you can specify any test method names.
+
+•	In TestNG enable you to grouping of test cases easily which is not possible in JUnit.
+
+•	TestNG supports following three 3 additional setUp/tearDown level:
+
+•	@Before/AfterSuite, @Before/AfterTest and @Before/AfterGroup.
+
+•	TestNG do not require extend any class.
+
+•	TestNG allows us to define the dependent test cases each test case is independent to other test case.
+
+•	TestNG allows us to execute of test cases based on group. Let’s take a scenario where we have created two set of groups “Regression” & “Sanity”. If we want to execute the test cases under Sanity group then it is possible in TestNG framework.
+
+•	Parallel execution of Selenium test cases is possible in TestNG.
+
+### Disadvantages:
+•	Still it depends on you and your actual requirement.
+
+•	No need to use TestNG if you do not want to prioritize your test and do you want to use annotation
+
+## PHPUnit:
+
+### Advantages:
+
+•	code coverage should more accurately show code that was actually tested.
+
+•	Testing gives code authors and reviewers confidence that patches produce the correct results. 
+
+•	Detect errors just after code is written. 
+
+•	The tests are run at the touch of a button and present their results in a clear format. 
+
+•	Tests run fast.
+
+•	The tests do not affect each other. If some changes are made in one test, the results of others tests do not change.
+
+### Disadvantages:
+
+•	The risks is that sometimes a test is meant to test multiple functions and it would require having multiple @covers annotations
+
+•	If you change the method or function name and don't update the @covers annotation, then your code coverage won't cover the function or method you actually tested.
+
+•	Some people have trouble with getting started: where to put the files, how big the scope of one unit test is and when to write a separate testing suite and so on. It would be difficult to write a test for people who are not programmers or familiar with PHP
+
+
+## RSpec:
+
+### Advantages:
+
+•	If there is a failure, it prints how to run just that one test at the bottom of the output. 
+
+•	One can easily copy and paste that line and run just the one test.
+
+### Disadvantages:
+
+•	RSpec is a DSL for writing tests.this is probably RSpec’s largest weakness.
+
+
+## Jmockit:
+
+### Advantages:
+
+•	Setup for JMockit is easy
+
+•	No specific annotation for partial mock
+
+•	Mocking exception throwing with JMockito is especially easy.
+
+•	Easily configured
+
+•	Record-replay-verify pattern
+
+•	Easiness
+### Disadvantages:
+
+•	Must use a Java agent to do bytecode instrumentation. 
+
+•	Can't use the signed junit.jar file shipped with Eclipse. 
+
+•	Have to learn a mock API.
+
+
+## Html Unit:
+
+### Advantages:
+
+•	Able to run far more instances simultaneously than non-headless drivers.
+
+•	Can make use of large amounts of factory-generated or manually created test variables in Data-Driven Testing
+
+•	Run-time can be reduced by up to 50% for most tasks.
+
+•	Can be executed without taking up the screen context of a computer.
+
+### Disadvantages:
+
+•	Hard to debug inconsistent failures on locating elements due to page loading too fast 
+
+•	Unintended interactions (losing the benefit of automated UI testing vs integration or unit testing) due to speed/headless state of browser 
+
+•	Code for non-headless drivers will not always work when driver is switched to htmlunit. I.e. switching between ChromeDriver and FirefoxDriver is usually pretty consistent in success rate with same code, but switching to HtmlUnit might need extra tending to.
+
 
 
