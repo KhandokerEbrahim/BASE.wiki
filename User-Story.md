@@ -54,7 +54,7 @@ System will show train   details:
         -Name
         -Destination
         -Time
-# Check ticket details
+# 8 Check ticket details
 As a user I want to check ticket details so that I can buy a ticket
 
 ## Confirmation:
