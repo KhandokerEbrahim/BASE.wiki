@@ -116,3 +116,127 @@ Entity Framework
 
 # 6 Continuous Intregrating Tool
 
+
+## Buildbot:
+
+### Advantages:
+
+•	Highly configurable builds
+
+•	Hosted internally
+
+•	Free open source
+
+•	No external web fonts by default
+
+•	They build your code and run your tests without your conscious involvement
+
+•	They can build your code and run your tests in multiple environments.
+
+•	They provide a de facto set of docs on your build & test environment.
+
+•	They are evidence that it is possible to build your code and run your tests on at least some platform.
+
+•	They can run all the tests, even the slow ones, regularly.
+
+### Disadvantages:
+
+•	It's online documentation is very sparse and it is very difficult to find docs for a consistent version number. Most of my gripes are with the Buildbot Website itself more than the product.
+
+•	Flexibility comes with a cost and you have to be a programmer to do something beyond trivial. Some of Buildbot extensions were hard to customize and reuse
+
+•	The learning curve to get started with this was much heavier.
+
+•	Debugging not easy
+
+
+
+## Jenkins:
+
+### Advantages:
+
+•	Easy installation
+
+•	There are a lot of plugins that can be installed on Jenkins to integrate different build and analysis tools
+
+•	Open source with great support
+
+•	Build and deployment automation. You can build almost any code base from most standard code repositories and push the artifacts to the application servers.
+
+•	Many plugins. The Plugin community is huge, so if Jenkins doesn't do something out of the box, there is probably a plugin to do it.
+
+•	Multiple step orchestration. Any build can be created with many steps, including pre and post build. Additionally, you can tie builds together.
+
+•	Delivery: Jenkins does a perfect job in hands of our Release Engineering department to provide new product builds to numerous projects in timely fashion.
+
+•	Continuous Integration: Quality Assurance team does not start working on a System Test of the new build until it passed an automated Sanity Test in a CI environment.
+
+•	Delivery (again): Development and QA teams no more spending hours looking at terminal screens while installing a new build to target environment and moreover we're now guarded from human errors in this automated process, thus saving precious time.
+
+### Disadvantages:
+
+•	UI Interface it’s very intuitive
+
+•	Configuration is a bit confusing
+
+•	Errors messages are not very clear about what went wrong.
+
+•	User management is a bit simple, and it is hard to manage users across multiple clients with the Jenkins internal database.
+
+•	Automated deployment and configuration of Jenkins itself. The config files are hard to template out and change with each version.
+
+•	Windows Slaves. Windows Java slaves are unreliable, especially when run as a service.
+
+•	With growing audience of Jenkins within our company the performance and thus usability of the Jenkins control page becoming more and more critical issue. All projects are listed in a single page without paging and it's an issue when you have many hundreds of projects listed.
+
+•	Learning curve is a little too steep: newcomers spend weeks to familiarize themselves with Jenkins. Configuring a project in Jenkins is not as intuitive as we would like it to be.
+
+
+
+## Perforce Helix:
+
+### Advantages:
+
+•	Workspace model: check out and work in a subset of the codebase, either as a Git repository or as a workspace in P4V, an IDE, or other clients. This lets you make changes that are atomic across the entire codebase instead of just within a repository.  (and you get the convenience of only having to sync the parts of the project that you actually need on that system.)
+
+•	Fine-grained access control. Set permissions down to the file level, not just repository or branch level.
+
+•	Support for very large codebases. You don't need to do the repository planning phase of setting up a large project, as you would with other Git management packages, since developers can configure workspaces to contain just the parts they need.
+
+•	Drag-and-drop versioning for office users through Perforce Commons. Easy to share versioned files with non-developer users, who can work in a simple web interface with history and comments.
+
+•	The Perforce visual client makes it easy to track changelists and file history
+
+•	Very stable with high performance
+
+•	Diff tool makes identifying code changes a snap.
+
+•	Works nicely with Visual Studio via plugin.
+
+•	Perforce Visual tool (P4V) is very extensive and pretty well organized. Perforce has a built in history tool.
+
+•	Very good history view: you can see when your code was last changed, committed, and by whom.
+
+•	You can add a lot of columns and history view, and sort a file by any of the columns.
+
+### Disadvantages:
+
+•	Performing integrations is somewhat confusing for new users.
+
+•	Managing multiple workspaces can get difficult
+
+•	Backing out changes can be problematic if split across multiple change lists
+
+•	The UI can be hard to navigate for people new to the product.
+
+•	It could do with some simplification in areas such as connecting to servers, etc.
+
+•	UI seems dated.
+
+•	I was having a hard time learning it. Even if you are an experienced developer, there is some learning curve.
+
+•	Can be slow when working with large data sets at once.
+
+•	When working on multiple workspaces on the same machine, Perforce can make it difficult not to mess up the code.
+
+
