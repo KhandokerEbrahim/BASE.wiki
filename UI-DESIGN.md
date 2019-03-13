@@ -16,12 +16,10 @@
 # 4 Update Details
 
 ![](https://github.com/KhandokerEbrahim/BASE/blob/master/update%20details.jpg)
-# 3 Insert Deatails
+
+# 5 Insert Deatails
 ![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/insert%20details.jpg)
 
-# 4 Delete Details
-
-![4 Delete Details](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/delete%20details.PNG)
 
 # 5 Insert Details
 ![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/ticket%20booking.jpg)
