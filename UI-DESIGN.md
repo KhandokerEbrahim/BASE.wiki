@@ -2,7 +2,7 @@
 
 ![1 Sign Up](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/log%20in.PNG)
 # 3 Update Details
-https://github.com/KhandokerEbrahim/BASE/blob/master/update%20details.jpg
+![](https://github.com/KhandokerEbrahim/BASE/blob/master/update%20details.jpg)
 # 3 Insert Deatails
 ![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/insert%20details.jpg)
 
