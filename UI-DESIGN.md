@@ -33,6 +33,8 @@
 
 # 11 Terms and policy
 
+![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/terms%20and%20policies.jpg)
+
 # 12 Train Tracking
 ![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/train%20tracking.PNG) 
 
