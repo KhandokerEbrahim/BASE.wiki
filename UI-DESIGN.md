@@ -19,6 +19,8 @@
 
 # 7 Search Train
 
+![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/search%20train.jpg)
+
 # 7 Offers
 
 ![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/offers.PNG)
