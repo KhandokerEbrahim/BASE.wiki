@@ -14,7 +14,10 @@
 ![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/ticket%20booking.jpg)
 
 # 6 Canceling Booking
+
 ![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/cancel%20booking.jpg)
+
+# 7 Search Train
 
 # 7 Offers
 
