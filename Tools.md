@@ -388,6 +388,8 @@ Entity Framework
 •	Unintended interactions (losing the benefit of automated UI testing vs integration or unit testing) due to speed/headless state of browser 
 
 •	Code for non-headless drivers will not always work when driver is switched to htmlunit. I.e. switching between ChromeDriver and FirefoxDriver is usually pretty consistent in success rate with same code, but switching to HtmlUnit might need extra tending to.
+# 5 Continuous Integration
+
 
 
 
