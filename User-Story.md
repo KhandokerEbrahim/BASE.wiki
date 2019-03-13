@@ -114,6 +114,64 @@ c.Fines if anyone pull chain unnecessarily
 
 d.Punishment if anyone takes drugs or explosive.
 
+# 11 Feedback & Complain 
+
+As a user I want to give my feedback & complain so that the train authority improve the condition
+
+
+## Confirmation
+
+You can complain about:
+
+a. Service
+       
+b. Food
+
+c. Security        
+
+d. Cabin        
+
+e. Seat        
+
+f. Others
+
+# 12 Train Tracking 
+
+As a user I want to track train so that I can get the latest location of the train. 
+
+## Confirmation
+
+System will show the last location of the train.
+
+Sorry the train is unavailable right now.
+
+# 13 Payment System  
+
+As a user I want to use payment system so that I can pay ticket fare.
+
+## Confirmation
+
+### Successful:
+
+Successfully paid.
+
+Ticket is confirmed.
+
+### Unsuccessful:
+
+Account number invalid
+
+Insufficient balance
+
+
+
+        
+
+
+
+        
+
+
 
 
 
