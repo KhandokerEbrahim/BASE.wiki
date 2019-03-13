@@ -73,6 +73,24 @@ c. 3rd class
 
 d. window seat
 
+# 9 Offers
+
+As a user I want to check offers so that I can take one
+
+## Confirmation:
+
+Available offers
+
+a.Eid offer
+
+b.Puja offer
+
+c.Special discount
+
+No offer available
+
+
+
 
 
 
