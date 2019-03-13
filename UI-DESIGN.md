@@ -17,9 +17,6 @@
 
 ![](https://github.com/KhandokerEbrahim/BASE/blob/master/update%20details.jpg)
 
-# 5 Insert Deatails
-![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/insert%20details.jpg)
-
 
 # 5 Insert Details
 ![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/ticket%20booking.jpg)
