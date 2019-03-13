@@ -1,6 +1,8 @@
 # 1 Sign Up
 
 ![1 Sign Up](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/log%20in.PNG)
+# 3 Insert Deatails
+![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/insert%20details.jpg)
 
 # 4 Delete Details
 
