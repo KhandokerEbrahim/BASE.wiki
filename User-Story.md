@@ -51,10 +51,21 @@ As a user I want to search a train so that I can take the train for a tour
 ## Confirmation:
 
 System will show train   details:
-
         -Name
         -Destination
         -Time
+# Check ticket details
+As a user I want to check ticket details so that I can buy a ticket
+
+## Confirmation:
+Type of ticket:
+a. 1st class
+b. 2nd class
+c. 3rd class
+d. window seat
+
+
+
 
 
 
