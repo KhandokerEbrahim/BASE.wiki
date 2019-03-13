@@ -10,6 +10,20 @@ b. “Incorrect user name, please try again”
 c. “Incorrect password, please try again”
 d. “Service unavailable – please try again later”
 “Account has expired – refer to account renewal page
+# 2 Ticket Booking
+As a user I want to book ticket so that I can travel
+
+## Confirmation:
+
+### Successful:
+
+Ticket booked successfully.
+System display tracking number.
+
+### Unsuccessful:
+
+Server is busy ,try again later.
+
 #  3 
 # 4 Delete Details
 As an admistrator I want to delete information so that there is no unnecessary information
