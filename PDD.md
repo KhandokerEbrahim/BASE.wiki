@@ -142,30 +142,42 @@ Sufficient budget
 
 
 
-9. Team Details
-Team Name: BASE
-Members: 
+# 9. Team Details
+
+## Team Name: BASE
+
+Members:
+ 
 SAYMA AHAMMED
-Coordinator
+
+Scrum master
+
 Roll: 10 
+
 MANSURA ISLAM ANIKA
-HR
+
+Normal team member
+
 Roll: 15 
 
-DIBA AFROZE
-Project Manager
-Roll: 17 
-
 KHANDOKER IBRAHIM HOSSAIN 
-Resource manager
+
+Project owner
+
 Roll: 38
 
-Communication Plan:
+## Communication Plan:
+
 We will communicate vaia:
-Trello 
+
+Trello
+ 
 Slack
+
 Toggl
-GitHub. 
+
+GitHub.
+ 
 Email
 
 
