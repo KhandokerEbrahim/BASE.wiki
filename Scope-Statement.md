@@ -4,8 +4,10 @@
 
 •	Project Deliverable: There are a scope of booking seat through online and save time and cost. For this system customer  have no need to go the counter and wait in queue for buying ticket.
 
-# 3.Project Owner: The project owner in our project is Khandoker ibrahim
-# 4.Sponsors:  The sponsor in our project is Sayma Ahammed.
+# 3.Project Owner: 
+The project owner in our project is Khandoker ibrahim
+# 4.Sponsors:
+  The sponsor in our project is Sayma Ahammed.
 
 
 # 5.Stakeholders:
