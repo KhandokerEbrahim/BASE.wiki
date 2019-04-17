@@ -41,20 +41,19 @@ A Java Bean is a simple java class with private properties and public getter and
 3.	Method name should be prefixed with “set”
 4.	It should take some argument
 
-`public class StudentBean{
+`public class StudentBean{`
 
-private String name;
+`private String name;`
 
-public void setName(String name)
-{
-this.name=name;
-}
-public String getName()
-{
-return name;
-}
-}
-`
+`public void setName(String name)`
+`{`
+`this.name=name;`
+`}`
+`public String getName()`
+`{`
+`return name;`
+`}`
+`}`
 
 Note: For boolean properties getter method can be prefixed with “get” or “is”
 ## Coding convention for Listners:
