@@ -16,6 +16,62 @@ Discussion :
 4.	Time tracker                            -      Toggl
 
 
+
+
+                      Action	           Team Member	                  Date
+1.	Trello Board
+
+2.	Toggl
+
+3.	Github
+
+4.	Github Wiki Page
+
+5.	Assign Team Roles
+
+6.	 Coding Standard
+
+
+
+7.	Git merge  conflict	done
+
+done
+
+done
+
+done
+
+done
+
+Team Member:
+Sayma Ahmed
+Khandoker Ibrahim Hossain
+
+Sayma Ahmed 
+Mansura Islam Anika
+Khandoker Ibrahim
+
+	 
+
+
+
+
+
+
+
+
+
+21 March 2019
+
+
+
+21  March 2019
+
+
+
+
+
+
 ***
 
 ***
