@@ -40,8 +40,8 @@ A Java Bean is a simple java class with private properties and public getter and
 2.	Return Type should be void
 3.	Method name should be prefixed with “set”
 4.	It should take some argument
-`
-public class StudentBean{
+
+`public class StudentBean{
 
 private String name;
 
