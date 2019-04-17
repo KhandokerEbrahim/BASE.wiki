@@ -13,7 +13,7 @@ Coding rules and guidelines ensure that software is:
 
 We will use Java as our coding language.
 There are some coding standard for Java:
-## Coding Standards for Components: It is recommended to write components name by its purpose. This approach improves the readability and maintainability of code.
+##  Coding Standards for Components: It is recommended to write components name by its purpose. This approach improves the readability and maintainability of code.
 ## Coding Standards for Classes: Usually class name should be noun starting with uppercase letter. If it contains multiple word than every inner word should start with uppercase.
 Eg: String, StringBuffer, Dog
 ## Coding Standards for Interface: Usually interface name should be adjective starting with uppercase letter. If it contains multiple word than every inner word should start with uppercase.
