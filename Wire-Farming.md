@@ -6,9 +6,7 @@ A wireframe is a layout of a web page that demonstrates what interface elements 
 The aim of a wireframe is to provide a visual understanding of a page early in a project to get stakeholder and project team approval before the creative phase gets under way. Wireframes can also be used to create the global and secondary navigation to ensure the terminology and structure used for the site meets user expectations.
 ## A wireframe is much easier to adapt than a concept design
 It is quicker and cheaper to review and amend the structure of the key pages in a wireframe format. Iterating the development of the wireframes to a final version will provide the client and the design team confidence that the page is catering to user needs whilst fulfilling the key business and project objectives.
-
- 
-
+![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/wire.jpg)
 
 ## Wireframing takes place early in the project lifecycle
 Often used to complete the User Centered Design process, wireframes are also used at the beginning of the design phase. A prototype usability test will often be a test of the wireframe pages to provide user feedback prior to the creative process.
