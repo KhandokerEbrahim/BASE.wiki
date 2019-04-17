@@ -16,8 +16,4 @@ Discussion :
 4.	Time tracker                            -      Toggl
 
 
-***
-
-
-
-w  d f
+ ![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/team%20Meeting.PNG)
