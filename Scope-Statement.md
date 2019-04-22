@@ -12,8 +12,11 @@ The project owner in our project is Khandoker ibrahim
 
 # 5.Stakeholders:
 •	 Project leader: Khandoker Ibrahim.
+
 •	Senior Management: Sayma Ahammed.
+
 •	Project Team Members:  Mansura Islam Anika. 
+
 # 6 .Project Customer:
   All people can be our project's customer specially who have no time for going to book seat . This project can help people  by saving time and cost for booking seat. So, the people who are wanted to travel by train they can be our customer.
         
