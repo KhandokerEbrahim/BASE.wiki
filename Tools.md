@@ -161,266 +161,112 @@ Entity Framework
 
 •	Not suitable for higher level testing. (Large test suites.)
 
+##TestNG:
 
-# 6 Continuous Intregrating Tools
 
-
-## Buildbot:
-
-### Advantages:
-
-•	Highly configurable builds
-
-•	Hosted internally
-
-•	Free open source
-
-•	No external web fonts by default
-
-•	They build your code and run your tests without your conscious involvement
-
-•	They can build your code and run your tests in multiple environments.
-
-•	They provide a de facto set of docs on your build & test environment.
-
-•	They are evidence that it is possible to build your code and run your tests on at least some platform.
-
-•	They can run all the tests, even the slow ones, regularly.
-
-### Disadvantages:
-
-•	It's online documentation is very sparse and it is very difficult to find docs for a consistent version number. Most of my gripes are with the Buildbot Website itself more than the product.
-
-•	Flexibility comes with a cost and you have to be a programmer to do something beyond trivial. Some of Buildbot extensions were hard to customize and reuse
-
-•	The learning curve to get started with this was much heavier.
-
-•	Debugging not easy
-
-
-
-## Jenkins:
-
-### Advantages:
-
-•	Easy installation
-
-•	There are a lot of plugins that can be installed on Jenkins to integrate different build and analysis tools
-
-•	Open source with great support
-
-•	Build and deployment automation. You can build almost any code base from most standard code repositories and push the artifacts to the application servers.
-
-•	Many plugins. The Plugin community is huge, so if Jenkins doesn't do something out of the box, there is probably a plugin to do it.
-
-•	Multiple step orchestration. Any build can be created with many steps, including pre and post build. Additionally, you can tie builds together.
-
-•	Delivery: Jenkins does a perfect job in hands of our Release Engineering department to provide new product builds to numerous projects in timely fashion.
-
-•	Continuous Integration: Quality Assurance team does not start working on a System Test of the new build until it passed an automated Sanity Test in a CI environment.
-
-•	Delivery (again): Development and QA teams no more spending hours looking at terminal screens while installing a new build to target environment and moreover we're now guarded from human errors in this automated process, thus saving precious time.
-
-### Disadvantages:
-
-•	UI Interface it’s very intuitive
-
-•	Configuration is a bit confusing
-
-•	Errors messages are not very clear about what went wrong.
-
-•	User management is a bit simple, and it is hard to manage users across multiple clients with the Jenkins internal database.
-
-•	Automated deployment and configuration of Jenkins itself. The config files are hard to template out and change with each version.
-
-•	Windows Slaves. Windows Java slaves are unreliable, especially when run as a service.
-
-•	With growing audience of Jenkins within our company the performance and thus usability of the Jenkins control page becoming more and more critical issue. All projects are listed in a single page without paging and it's an issue when you have many hundreds of projects listed.
-
-•	Learning curve is a little too steep: newcomers spend weeks to familiarize themselves with Jenkins. Configuring a project in Jenkins is not as intuitive as we would like it to be.
-
-
-
-## Perforce Helix:
-
-### Advantages:
-
-•	Workspace model: check out and work in a subset of the codebase, either as a Git repository or as a workspace in P4V, an IDE, or other clients. This lets you make changes that are atomic across the entire codebase instead of just within a repository.  (and you get the convenience of only having to sync the parts of the project that you actually need on that system.)
-
-•	Fine-grained access control. Set permissions down to the file level, not just repository or branch level.
-
-•	Support for very large codebases. You don't need to do the repository planning phase of setting up a large project, as you would with other Git management packages, since developers can configure workspaces to contain just the parts they need.
-
-•	Drag-and-drop versioning for office users through Perforce Commons. Easy to share versioned files with non-developer users, who can work in a simple web interface with history and comments.
-
-•	The Perforce visual client makes it easy to track changelists and file history
-
-•	Very stable with high performance
-
-•	Diff tool makes identifying code changes a snap.
-
-•	Works nicely with Visual Studio via plugin.
-
-•	Perforce Visual tool (P4V) is very extensive and pretty well organized. Perforce has a built in history tool.
-
-•	Very good history view: you can see when your code was last changed, committed, and by whom.
-
-•	You can add a lot of columns and history view, and sort a file by any of the columns.
-
-### Disadvantages:
-
-•	Performing integrations is somewhat confusing for new users.
-
-•	Managing multiple workspaces can get difficult
-
-•	Backing out changes can be problematic if split across multiple change lists
-
-•	The UI can be hard to navigate for people new to the product.
-
-•	It could do with some simplification in areas such as connecting to servers, etc.
-
-•	UI seems dated.
-
-•	I was having a hard time learning it. Even if you are an experienced developer, there is some learning curve.
-
-•	Can be slow when working with large data sets at once.
-
-•	When working on multiple workspaces on the same machine, Perforce can make it difficult not to mess up the code.
-## TestNG:
-
-
-### Advantages :
+###Advantages :
 
 •	It generate logs
-
 •	You can do parallel testing
-
 •	Annotations helps to set program/function priority easy
-
 •	Allow to generate HTML report of execution
-
 •	You can group test cases
-
 •	You can set test cases priorities.
-
 •	You can do data Parameterization
-
 •	TestNG really makes automation testing easy.
-
 •	In TestNG Annotations are easy to understand over JUnit.
-
 •	In TestNG there is no constraint like you have to declare @BeforeClass and @AfterClass, which is present in JUnit.
-
 •	As method name constraint is present in JUnit, such method name constraint is not present in TestNG and you can specify any test method names.
-
 •	In TestNG enable you to grouping of test cases easily which is not possible in JUnit.
-
 •	TestNG supports following three 3 additional setUp/tearDown level:
-
 •	@Before/AfterSuite, @Before/AfterTest and @Before/AfterGroup.
-
 •	TestNG do not require extend any class.
-
 •	TestNG allows us to define the dependent test cases each test case is independent to other test case.
-
 •	TestNG allows us to execute of test cases based on group. Let’s take a scenario where we have created two set of groups “Regression” & “Sanity”. If we want to execute the test cases under Sanity group then it is possible in TestNG framework.
-
 •	Parallel execution of Selenium test cases is possible in TestNG.
 
-### Disadvantages:
+###Disadvantages:
 •	Still it depends on you and your actual requirement.
-
 •	No need to use TestNG if you do not want to prioritize your test and do you want to use annotation
 
-## PHPUnit:
+##PHPUnit:
 
-### Advantages:
+###Advantages:
 
 •	code coverage should more accurately show code that was actually tested.
-
 •	Testing gives code authors and reviewers confidence that patches produce the correct results. 
-
 •	Detect errors just after code is written. 
-
 •	The tests are run at the touch of a button and present their results in a clear format. 
-
 •	Tests run fast.
-
 •	The tests do not affect each other. If some changes are made in one test, the results of others tests do not change.
 
-### Disadvantages:
+###Disadvantages:
 
 •	The risks is that sometimes a test is meant to test multiple functions and it would require having multiple @covers annotations
-
 •	If you change the method or function name and don't update the @covers annotation, then your code coverage won't cover the function or method you actually tested.
-
 •	Some people have trouble with getting started: where to put the files, how big the scope of one unit test is and when to write a separate testing suite and so on. It would be difficult to write a test for people who are not programmers or familiar with PHP
 
 
-## RSpec:
+##RSpec:
 
-### Advantages:
+###Advantages:
 
 •	If there is a failure, it prints how to run just that one test at the bottom of the output. 
-
 •	One can easily copy and paste that line and run just the one test.
 
-### Disadvantages:
+###Disadvantages:
 
 •	RSpec is a DSL for writing tests.this is probably RSpec’s largest weakness.
 
 
-## Jmockit:
+##Jmockit:
 
-### Advantages:
+###Advantages:
 
 •	Setup for JMockit is easy
-
 •	No specific annotation for partial mock
-
 •	Mocking exception throwing with JMockito is especially easy.
-
 •	Easily configured
-
 •	Record-replay-verify pattern
-
 •	Easiness
-### Disadvantages:
+
+###Disadvantages:
 
 •	Must use a Java agent to do bytecode instrumentation. 
-
 •	Can't use the signed junit.jar file shipped with Eclipse. 
-
 •	Have to learn a mock API.
 
 
-## Html Unit:
+##Html Unit:
 
-### Advantages:
+###Advantages:
 
 •	Able to run far more instances simultaneously than non-headless drivers.
-
 •	Can make use of large amounts of factory-generated or manually created test variables in Data-Driven Testing
-
 •	Run-time can be reduced by up to 50% for most tasks.
-
 •	Can be executed without taking up the screen context of a computer.
 
-### Disadvantages:
+###Disadvantages:
 
 •	Hard to debug inconsistent failures on locating elements due to page loading too fast 
-
 •	Unintended interactions (losing the benefit of automated UI testing vs integration or unit testing) due to speed/headless state of browser 
-
 •	Code for non-headless drivers will not always work when driver is switched to htmlunit. I.e. switching between ChromeDriver and FirefoxDriver is usually pretty consistent in success rate with same code, but switching to HtmlUnit might need extra tending to.
+
+
+
+
+
+
+
+
 # 5 Continuous Integration
-Continuous integration tools::
+#Continuous integration tools::
 
 
 
-Buildbot:
+##Buildbot:
 
-Advantages:
+###Advantages:
 
 •	Highly configurable builds
 •	Hosted internally
@@ -432,7 +278,7 @@ Advantages:
 •	They are evidence that it is possible to build your code and run your tests on at least some platform.
 •	They can run all the tests, even the slow ones, regularly.
 
-Disadvantages:
+###Disadvantages:
 
 •	It's online documentation is very sparse and it is very difficult to find docs for a consistent version number. Most of my gripes are with the Buildbot Website itself more than the product.
 •	Flexibility comes with a cost and you have to be a programmer to do something beyond trivial. Some of Buildbot extensions were hard to customize and reuse
@@ -441,9 +287,9 @@ Disadvantages:
 
 
 
-Jenkins:
+##Jenkins:
 
-Advantages:
+###Advantages:
 
 •	Easy installation
 •	There are a lot of plugins that can be installed on Jenkins to integrate different build and analysis tools
@@ -455,7 +301,7 @@ Advantages:
 •	Continuous Integration: Quality Assurance team does not start working on a System Test of the new build until it passed an automated Sanity Test in a CI environment.
 •	Delivery (again): Development and QA teams no more spending hours looking at terminal screens while installing a new build to target environment and moreover we're now guarded from human errors in this automated process, thus saving precious time.
 
-Disadvantages:
+###Disadvantages:
 
 •	UI Interface it’s very intuitive
 •	Configuration is a bit confusing
@@ -468,9 +314,9 @@ Disadvantages:
 
 
 
-Perforce Helix:
+##Perforce Helix:
 
-Advantages:
+###Advantages:
 
 •	Workspace model: check out and work in a subset of the codebase, either as a Git repository or as a workspace in P4V, an IDE, or other clients. This lets you make changes that are atomic across the entire codebase instead of just within a repository.  (and you get the convenience of only having to sync the parts of the project that you actually need on that system.)
 •	Fine-grained access control. Set permissions down to the file level, not just repository or branch level.
@@ -484,7 +330,7 @@ Advantages:
 •	Very good history view: you can see when your code was last changed, committed, and by whom.
 •	You can add a lot of columns and history view, and sort a file by any of the columns.
 
-Disadvantages:
+###Disadvantages:
 
 •	Performing integrations is somewhat confusing for new users
 •	Managing multiple workspaces can get difficult
@@ -497,9 +343,9 @@ Disadvantages:
 •	When working on multiple workspaces on the same machine, Perforce can make it difficult not to mess up the code.
 
 
-Bamboo:
+##Bamboo:
 
-Advantages:
+###Advantages:
 
 •	Has a better UX, has support, and goes through QA.
 •	The best JIRA integration
@@ -525,7 +371,7 @@ Advantages:
 •	Continuous Deployment
 
 
-Disadvantages:
+###Disadvantages:
 
 •	No passing of properties
 •	No concept of build promotion
@@ -535,9 +381,9 @@ Disadvantages:
 •	The soon-to-be lack of a cloud solution has lost us as a customer
 
 
-Teamcity:
+##Teamcity:
 
-Advantages:
+###Advantages:
 
 •	TeamCity provides a great integration with git, especially Bitbucket.
 •	When a new code release (build) fails TeamCity has a great tool for investigation and troubleshooting.
@@ -549,7 +395,7 @@ Advantages:
 •	Cross platform. TeamCity runs on most configurations, and a master can configure agents of other OS types, so it can build nearly anything.
 •	Price. It's free for limited use, so you don't need to pay until you ramp up and are using it a lot.
 
-Disadvantages:
+###Disadvantages:
 
 •	The upgrade process could be smoother. Moving from one major version to another involves jumping onto all your servers and often causes some pain.
 •	Log formatting could be a little clearer, though that is true for almost all build systems.
@@ -560,9 +406,9 @@ Disadvantages:
 
 
 
-Circle ci:
+##Circle ci:
 
-Advantages:
+###Advantages:
 
 •	Automated builds! This is really why you get CircleCI, to automate the build process. This makes building your application far more reliable and repeatable. It can also run tests and verify your application is working as expected.
 •	Simple. Unlike Jenkins, Teamcity, or other platforms, CircleCI doesn't need a lot of setup. It's completely hosted, so there's no infrastructure to set up. The config file does take a bit to understand, but if you follow their example and start with something small and add to it, you can get it up and going quicker than it first looks.
@@ -575,7 +421,7 @@ Advantages:
 •	Fast and easy
 •	Clean documentation
 
-Disadvantages:
+###Disadvantages:
 
 •	Incomplete Docker support - currently CircleCi doesn't support docker exec (although they have a workaround), which is a little frustrating for our team.
 •	Old Ubuntu versions - the containers used to use Ubuntu Precise which made provisioning more difficult, but they are currently moving to Trusty Tahr.
@@ -583,28 +429,28 @@ Disadvantages:
 •	Questions to account rep can sometimes take too long (for us -- > 1 day) to respond
 
 
-Codeship:
+##Codeship:
 
-Advantages:
+###Advantages:
 
 •	Pretty easy to set up.
 •	Great documentation.
 •	Can be integrated with top tech companies.
 
-Disadvantages:
+###Disadvantages:
 •	User Interface.
 
 
-Travis:
+##Travis:
 
-Advantages:
+###Advantages:
 
 •	Lightweight and easy to set up
 •	Free for open source projects
 •	No dedicated server needed
 •	Build matrix feature
 
-Disadvantages:
+###Disadvantages:
 
 •	Enterprise plans come with a cost
 •	Limited options for customization
