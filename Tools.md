@@ -74,7 +74,7 @@ Oracle drives MySQL innovation, delivering new capabilities to power next genera
 * Difficult to debug: It is difficult to debug stored procedures. Only a few database management systems allow you to debug stored procedures. Unfortunately, MySQL does not provide facilities for debugging stored procedures.
 
 * Difficult to maintain: It is not easy to develop and maintain stored procedures. Developing and maintaining stored procedures are often required a specialized skill set that not all application developers possess. This may lead to problems in both application development and maintenance phases.
-# 5 Unit Testing Tools
+# 4 Unit Testing Tools
 A unit testing is a procedure used to verify that a particular module of ource code is working properly
 companys wants to achieve three related goals :
 •	Faster time-to-market
@@ -161,10 +161,10 @@ Entity Framework
 
 •	Not suitable for higher level testing. (Large test suites.)
 
-##TestNG:
+## TestNG:
 
 
-###Advantages :
+### Advantages :
 
 •	It generate logs
 •	You can do parallel testing
@@ -185,13 +185,13 @@ Entity Framework
 •	TestNG allows us to execute of test cases based on group. Let’s take a scenario where we have created two set of groups “Regression” & “Sanity”. If we want to execute the test cases under Sanity group then it is possible in TestNG framework.
 •	Parallel execution of Selenium test cases is possible in TestNG.
 
-###Disadvantages:
+### Disadvantages:
 •	Still it depends on you and your actual requirement.
 •	No need to use TestNG if you do not want to prioritize your test and do you want to use annotation
 
-##PHPUnit:
+## PHPUnit:
 
-###Advantages:
+### Advantages:
 
 •	code coverage should more accurately show code that was actually tested.
 •	Testing gives code authors and reviewers confidence that patches produce the correct results. 
@@ -200,28 +200,28 @@ Entity Framework
 •	Tests run fast.
 •	The tests do not affect each other. If some changes are made in one test, the results of others tests do not change.
 
-###Disadvantages:
+### Disadvantages:
 
 •	The risks is that sometimes a test is meant to test multiple functions and it would require having multiple @covers annotations
 •	If you change the method or function name and don't update the @covers annotation, then your code coverage won't cover the function or method you actually tested.
 •	Some people have trouble with getting started: where to put the files, how big the scope of one unit test is and when to write a separate testing suite and so on. It would be difficult to write a test for people who are not programmers or familiar with PHP
 
 
-##RSpec:
+## RSpec:
 
-###Advantages:
+### Advantages:
 
 •	If there is a failure, it prints how to run just that one test at the bottom of the output. 
 •	One can easily copy and paste that line and run just the one test.
 
-###Disadvantages:
+### Disadvantages:
 
 •	RSpec is a DSL for writing tests.this is probably RSpec’s largest weakness.
 
 
-##Jmockit:
+## Jmockit:
 
-###Advantages:
+### Advantages:
 
 •	Setup for JMockit is easy
 •	No specific annotation for partial mock
@@ -230,23 +230,23 @@ Entity Framework
 •	Record-replay-verify pattern
 •	Easiness
 
-###Disadvantages:
+### Disadvantages:
 
 •	Must use a Java agent to do bytecode instrumentation. 
 •	Can't use the signed junit.jar file shipped with Eclipse. 
 •	Have to learn a mock API.
 
 
-##Html Unit:
+## Html Unit:
 
-###Advantages:
+### Advantages:
 
 •	Able to run far more instances simultaneously than non-headless drivers.
 •	Can make use of large amounts of factory-generated or manually created test variables in Data-Driven Testing
 •	Run-time can be reduced by up to 50% for most tasks.
 •	Can be executed without taking up the screen context of a computer.
 
-###Disadvantages:
+### Disadvantages:
 
 •	Hard to debug inconsistent failures on locating elements due to page loading too fast 
 •	Unintended interactions (losing the benefit of automated UI testing vs integration or unit testing) due to speed/headless state of browser 
@@ -260,7 +260,7 @@ Entity Framework
 
 
 
-# 6 Continuous integration tools::
+# 5 Continuous integration tools::
 
 
 
