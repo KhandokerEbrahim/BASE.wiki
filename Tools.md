@@ -259,14 +259,14 @@ Entity Framework
 
 
 
-# 5 Continuous Integration
-#Continuous integration tools::
+
+# 6 Continuous integration tools::
 
 
 
-##Buildbot:
+## Buildbot:
 
-###Advantages:
+### Advantages:
 
 •	Highly configurable builds
 •	Hosted internally
@@ -278,7 +278,7 @@ Entity Framework
 •	They are evidence that it is possible to build your code and run your tests on at least some platform.
 •	They can run all the tests, even the slow ones, regularly.
 
-###Disadvantages:
+###D isadvantages:
 
 •	It's online documentation is very sparse and it is very difficult to find docs for a consistent version number. Most of my gripes are with the Buildbot Website itself more than the product.
 •	Flexibility comes with a cost and you have to be a programmer to do something beyond trivial. Some of Buildbot extensions were hard to customize and reuse
@@ -287,9 +287,9 @@ Entity Framework
 
 
 
-##Jenkins:
+## Jenkins:
 
-###Advantages:
+### Advantages:
 
 •	Easy installation
 •	There are a lot of plugins that can be installed on Jenkins to integrate different build and analysis tools
@@ -301,7 +301,7 @@ Entity Framework
 •	Continuous Integration: Quality Assurance team does not start working on a System Test of the new build until it passed an automated Sanity Test in a CI environment.
 •	Delivery (again): Development and QA teams no more spending hours looking at terminal screens while installing a new build to target environment and moreover we're now guarded from human errors in this automated process, thus saving precious time.
 
-###Disadvantages:
+### Disadvantages:
 
 •	UI Interface it’s very intuitive
 •	Configuration is a bit confusing
@@ -314,9 +314,9 @@ Entity Framework
 
 
 
-##Perforce Helix:
+## Perforce Helix:
 
-###Advantages:
+### Advantages:
 
 •	Workspace model: check out and work in a subset of the codebase, either as a Git repository or as a workspace in P4V, an IDE, or other clients. This lets you make changes that are atomic across the entire codebase instead of just within a repository.  (and you get the convenience of only having to sync the parts of the project that you actually need on that system.)
 •	Fine-grained access control. Set permissions down to the file level, not just repository or branch level.
@@ -330,7 +330,7 @@ Entity Framework
 •	Very good history view: you can see when your code was last changed, committed, and by whom.
 •	You can add a lot of columns and history view, and sort a file by any of the columns.
 
-###Disadvantages:
+### Disadvantages:
 
 •	Performing integrations is somewhat confusing for new users
 •	Managing multiple workspaces can get difficult
@@ -343,9 +343,9 @@ Entity Framework
 •	When working on multiple workspaces on the same machine, Perforce can make it difficult not to mess up the code.
 
 
-##Bamboo:
+## Bamboo:
 
-###Advantages:
+### Advantages:
 
 •	Has a better UX, has support, and goes through QA.
 •	The best JIRA integration
@@ -371,7 +371,7 @@ Entity Framework
 •	Continuous Deployment
 
 
-###Disadvantages:
+### Disadvantages:
 
 •	No passing of properties
 •	No concept of build promotion
@@ -381,9 +381,9 @@ Entity Framework
 •	The soon-to-be lack of a cloud solution has lost us as a customer
 
 
-##Teamcity:
+## Teamcity:
 
-###Advantages:
+### Advantages:
 
 •	TeamCity provides a great integration with git, especially Bitbucket.
 •	When a new code release (build) fails TeamCity has a great tool for investigation and troubleshooting.
@@ -395,7 +395,7 @@ Entity Framework
 •	Cross platform. TeamCity runs on most configurations, and a master can configure agents of other OS types, so it can build nearly anything.
 •	Price. It's free for limited use, so you don't need to pay until you ramp up and are using it a lot.
 
-###Disadvantages:
+### Disadvantages:
 
 •	The upgrade process could be smoother. Moving from one major version to another involves jumping onto all your servers and often causes some pain.
 •	Log formatting could be a little clearer, though that is true for almost all build systems.
@@ -406,9 +406,9 @@ Entity Framework
 
 
 
-##Circle ci:
+## Circle ci:
 
-###Advantages:
+### Advantages:
 
 •	Automated builds! This is really why you get CircleCI, to automate the build process. This makes building your application far more reliable and repeatable. It can also run tests and verify your application is working as expected.
 •	Simple. Unlike Jenkins, Teamcity, or other platforms, CircleCI doesn't need a lot of setup. It's completely hosted, so there's no infrastructure to set up. The config file does take a bit to understand, but if you follow their example and start with something small and add to it, you can get it up and going quicker than it first looks.
@@ -421,7 +421,7 @@ Entity Framework
 •	Fast and easy
 •	Clean documentation
 
-###Disadvantages:
+### Disadvantages:
 
 •	Incomplete Docker support - currently CircleCi doesn't support docker exec (although they have a workaround), which is a little frustrating for our team.
 •	Old Ubuntu versions - the containers used to use Ubuntu Precise which made provisioning more difficult, but they are currently moving to Trusty Tahr.
@@ -429,28 +429,28 @@ Entity Framework
 •	Questions to account rep can sometimes take too long (for us -- > 1 day) to respond
 
 
-##Codeship:
+## Codeship:
 
-###Advantages:
+### Advantages:
 
 •	Pretty easy to set up.
 •	Great documentation.
 •	Can be integrated with top tech companies.
 
-###Disadvantages:
+### Disadvantages:
 •	User Interface.
 
 
-##Travis:
+## Travis:
 
-###Advantages:
+### Advantages:
 
 •	Lightweight and easy to set up
 •	Free for open source projects
 •	No dedicated server needed
 •	Build matrix feature
 
-###Disadvantages:
+### Disadvantages:
 
 •	Enterprise plans come with a cost
 •	Limited options for customization
