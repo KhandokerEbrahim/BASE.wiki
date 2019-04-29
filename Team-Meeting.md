@@ -20,6 +20,13 @@ Discussion :
  ![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/team%20Meeting.PNG)
 
 
+
 # Meeting 1
+![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/IMG/Meeting/Meeting%201/1.PNG)
+![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/IMG/Meeting/Meeting%201/2.PNG)
+![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/IMG/Meeting/Meeting%201/3.PNG)
+![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/IMG/Meeting/Meeting%201/4.PNG)
 
 # Meeting 2
+![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/IMG/Meeting/Meeting%202/1.PNG)
+![](https://github.com/KhandokerEbrahim/BASE/blob/master/RESOURCES/IMG/Meeting/Meeting%202/2.PNG)
