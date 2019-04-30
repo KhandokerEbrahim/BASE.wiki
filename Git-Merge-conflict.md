@@ -1,0 +1,1 @@
+We are very new with github.In sprint1 we will code in different folder.So no conflict will be happen in sprint1 . In next meeting (meeting 3) we will discuss about Git Merge Conflit.  
