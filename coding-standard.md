@@ -25,8 +25,8 @@ Eg: Runnable, Serializable, Comparable
 Usually method name should either be verb or verb noun combination starting with lower letter. If it contains multiple word than every inner word should start with uppercase.
 Eg: print(), sleep(), setSalary()
 ## Coding Standards for Variables:
-Usually variable name should be noun starting with lowercase letter. If it contains multiple word than every inner word should start with uppercase.
-Eg: name, age. mobileNumber
+Usually variable name should be noun starting with Uppercase letter. If it contains multiple word than every inner word should start with uppercase.We will use Pascle Case. 
+Eg: Name, Age. MobileNumber
 ## Coding Standards for Constants: 
 Usually constant name should be noun. It should contain only uppercase If it contains multiple word than words are separated with ( _ ) underscore symbol. Usually we declare constants with public static and final modifiers.
 ## Java Bean Coding Standards: 
